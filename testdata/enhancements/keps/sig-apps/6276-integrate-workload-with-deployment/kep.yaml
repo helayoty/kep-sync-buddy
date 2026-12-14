@@ -1,0 +1,15 @@
+title: Integrate Workload with Deployment
+kep-number: 6276
+owning-sig: sig-apps
+status: implementable
+stage: alpha
+latest-milestone: "v1.38"
+milestone:
+  alpha: "v1.38"
+feature-gates:
+  - name: WorkloadWithDeployment
+    components:
+      - kube-controller-manager
+disable-supported: true
+metrics:
+  - deployment_workload_sync_total

@@ -1,0 +1,33 @@
+[
+  {
+    "number": 143235,
+    "title": "Deployment delegation for Workload",
+    "body": "#### Which issue(s) this PR is related to:\n<!--\nKEP: https://github.com/kubernetes/enhancements/issues/<kep-issue-number>\n-->\nKEP: https://github.com/kubernetes/enhancements/issues/6276\n",
+    "merge_commit": "0123456789abcdef",
+    "merged_at": "2026-11-02T10:00:00Z",
+    "files": [
+      "pkg/controller/deployment/deployment_scheduling_manager.go",
+      "pkg/controller/deployment/sync.go",
+      "pkg/controller/deployment/zz_generated.deepcopy.go"
+    ]
+  },
+  {
+    "number": 143300,
+    "title": "Follow-up fix",
+    "body": "Fixes a bug found while testing kep.k8s.io/6276.",
+    "merge_commit": "fedcba9876543210",
+    "merged_at": "2026-11-05T10:00:00Z",
+    "files": [
+      "pkg/controller/deployment/sync.go",
+      "pkg/controller/replicaset/removed_later.go"
+    ]
+  },
+  {
+    "number": 140000,
+    "title": "Job delegation",
+    "body": "KEP: https://github.com/kubernetes/enhancements/issues/5547",
+    "merge_commit": "aaaaaaaaaaaaaaaa",
+    "merged_at": "2026-07-01T10:00:00Z",
+    "files": ["pkg/controller/job/job_controller.go"]
+  }
+]
